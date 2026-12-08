@@ -1,0 +1,82 @@
+<resources>
+    <string name="app_name">BountyPulse</string>
+    <string name="notification_channel_name">HackerOne Real-Time Alerts</string>
+    <string name="notification_channel_desc">Instant alerts for newly launched companies, scope expansions, and disclosed reports on HackerOne.</string>
+    <string name="live_channel_name">Live Radar Engine</string>
+    <string name="live_channel_desc">Ongoing status notification while continuous real-time HackerOne monitoring is active.</string>
+
+    <!-- Navigation -->
+    <string name="nav_radar">Radar</string>
+    <string name="nav_alerts">Alerts</string>
+    <string name="nav_hacktivity">Hacktivity</string>
+    <string name="nav_monitor">Monitor</string>
+
+    <!-- Radar Screen -->
+    <string name="radar_title">BountyPulse</string>
+    <string name="radar_subtitle">Real-time HackerOne launch &amp; disclosure radar</string>
+    <string name="sync_now">Scan</string>
+    <string name="syncing_label">Scanning live…</string>
+    <string name="live_stream_active">LIVE RADAR</string>
+    <string name="live_stream_standby">IN-APP LIVE</string>
+    <string name="just_launched_section">Just Launched on HackerOne</string>
+    <string name="all_programs_section">Program Directory</string>
+    <string name="search_programs_hint">Search company, @handle, or scope…</string>
+    <string name="filter_new_launches">New</string>
+    <string name="filter_bounty_only">Bounty</string>
+    <string name="filter_watchlist">Watchlist</string>
+    <string name="filter_all">All</string>
+    <string name="stat_programs">Programs</string>
+    <string name="stat_new_detected">New</string>
+    <string name="stat_watchlisted">Watched</string>
+    <string name="last_sync_never">Connecting live feed…</string>
+    <string name="empty_radar_title">No matching programs</string>
+    <string name="empty_radar_subtitle">Try clearing your filter or tap Scan to pull the latest HackerOne directory.</string>
+
+    <!-- Alerts Screen -->
+    <string name="alerts_title">Alert Inbox</string>
+    <string name="alerts_subtitle">Real-time launches, scope changes &amp; disclosures</string>
+    <string name="mark_all_read">Mark read</string>
+    <string name="clear_alerts">Clear</string>
+    <string name="permission_banner_title">Enable Real-Time Notifications</string>
+    <string name="permission_banner_desc">Allow Android notifications so BountyPulse pushes instant heads-up alerts the moment a new company launches on HackerOne.</string>
+    <string name="permission_enable_btn">Allow Instant Alerts</string>
+    <string name="permission_denied_note">Notification permission was denied. Enable it in Android Settings to receive real-time push alerts.</string>
+    <string name="empty_alerts_title">All quiet on the radar</string>
+    <string name="empty_alerts_subtitle">As soon as a new company launches on HackerOne or a watched scope expands, real-time alerts appear here.</string>
+
+    <!-- Hacktivity Screen -->
+    <string name="hacktivity_title">Live Hacktivity</string>
+    <string name="hacktivity_subtitle">Streaming public HackerOne disclosures</string>
+    <string name="empty_hacktivity_title">No disclosures loaded</string>
+    <string name="empty_hacktivity_subtitle">Live radar refreshes Hacktivity automatically, or tap Scan on Radar.</string>
+
+    <!-- Monitor Settings Screen -->
+    <string name="monitor_title">Real-Time Engine</string>
+    <string name="monitor_subtitle">Continuous background radar &amp; instant alert controls</string>
+    <string name="section_realtime">Continuous Live Radar</string>
+    <string name="realtime_desc">Keep a lightweight foreground monitor running even when the app is closed for instant HackerOne alerts.</string>
+    <string name="live_interval_label">Real-Time Scan Cadence</string>
+    <string name="test_alert_btn">Send Test Alert</string>
+    <string name="section_polling">Battery-Saver Fallback Sync</string>
+    <string name="section_triggers">Alert Triggers</string>
+    <string name="trigger_new_companies">New HackerOne Companies</string>
+    <string name="trigger_new_companies_desc">Instant alert whenever a new public program launches</string>
+    <string name="trigger_bounty_only">Paid Bounties Only</string>
+    <string name="trigger_bounty_only_desc">Skip VDP-only programs when firing new company alerts</string>
+    <string name="trigger_watchlist_scope">Watchlist Scope Expansions</string>
+    <string name="trigger_watchlist_scope_desc">Alert when a watched company adds new in-scope assets</string>
+    <string name="trigger_hacktivity_high">Critical &amp; High Disclosures</string>
+    <string name="trigger_hacktivity_high_desc">Instant notification when high-impact Hacktivity reports drop</string>
+    <string name="section_maintenance">Directory Cache</string>
+    <string name="force_resync">Reset &amp; Full Resync</string>
+
+    <!-- Program Detail Screen -->
+    <string name="back_cd">Navigate back</string>
+    <string name="open_hackerone">Open on HackerOne</string>
+    <string name="open_website">Company Site</string>
+    <string name="watch_program">Watch</string>
+    <string name="watching_program">Watching</string>
+    <string name="tab_in_scope">In Scope</string>
+    <string name="tab_out_of_scope">Out of Scope</string>
+    <string name="no_assets_listed">No assets listed in this section.</string>
+</resources>

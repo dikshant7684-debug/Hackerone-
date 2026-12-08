@@ -1,0 +1,6 @@
+{
+  "name": "BountyPulse",
+  "description": "Track newly launched companies, scope updates, and latest Hacktivity notifications on HackerOne.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
